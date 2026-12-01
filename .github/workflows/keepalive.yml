@@ -1,12 +1,9 @@
-# Despertador do Supabase: o plano grátis pausa o projeto depois de 7 dias sem uso.
-# Este agendamento do GitHub chama o Supabase a cada 2 dias para mantê-lo acordado.
-# Vai no repositório flpd-releases, no caminho: .github/workflows/keepalive.yml
 name: Manter Supabase acordado
 
 on:
   schedule:
-    - cron: '17 12 */2 * *'   # a cada 2 dias, 09:17 (horário de Brasília)
-  workflow_dispatch:           # botão para rodar na mão
+    - cron: '17 12 */2 * *'   
+  workflow_dispatch:           
 
 permissions:
   contents: write
@@ -22,8 +19,6 @@ jobs:
             -H "Content-Type: application/json" -d '{}'
           echo " <- Supabase respondeu"
 
-      # O GitHub desliga agendamentos de repositórios parados há 60 dias.
-      # Gravar a data num arquivo conta como atividade e evita isso.
       - uses: actions/checkout@v4
       - name: Registrar atividade
         run: |
