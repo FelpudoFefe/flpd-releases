@@ -4,8 +4,7 @@
 
 Hub de programas, macros e ferramentas para quem joga no PC (Windows 10/11). Um projeto só gera dois apps:
 
-- **FLPD Engine** (Cliente): o app de quem usa. Ativa a key, usa os programas e se atualiza sozinho.
-- **FLPD Admin**: o painel do dono. Edita o conteúdo, gera keys e cupons, vê clientes e pedidos.
+- **FLPD Engine** : o app de quem usa. Ativa a key, usa os programas e se atualiza sozinho.
 
 Os dois conversam pelo **Supabase**. O que é editado no Admin chega no Cliente em até ~20 segundos, sem precisar mandar app novo.
 
