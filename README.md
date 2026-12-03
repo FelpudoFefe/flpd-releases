@@ -1,142 +1,73 @@
-# FLPD Engine
+<div align="center">
 
-**Versão atual: 1.21.0**
+# ⚡ FLPD Engine
 
----
+**Tudo o que um gamer de PC precisa, num app só.**
 
-## O que o app tem
+Ferramentas, macros, música, sala com os amigos e um checkup completo do PC, com um visual moderno que você deixa do seu jeito.
 
-### Início
-- Boas-vindas com frases que mudam toda vez que o app abre e foto de perfil (aceita **GIF animado**).
-- Jogos favoritos, o que está grátis no momento e a música que está tocando.
-- Tour rápido para quem usa pela primeira vez.
+`Windows 10 / 11` · `Atualiza sozinho` · `Leve e rápido`
 
-### Programas e Arsenal
-- Macros e ferramentas por categoria (Fortnite, Desempenho, utilidades).
-- **Macro de Fortnite:** reconhece lobby, telas de modo e de descoberta, e conta os tesouros por print da tela. Não lê a memória do jogo nem mexe no anti-cheat.
-- **Atualizador do PC (checkup):**
-  - Drivers antigos, genéricos ou com problema (Wi-Fi, rede, vídeo, som, Bluetooth, chipset).
-  - Atualizações do Windows Update e programas desatualizados (winget).
-  - Caixinhas para escolher o que atualizar, mais os botões **Atualizar selecionados** e **Atualizar tudo**.
-- Booster, limpador, mira (crosshair), conversor, downloader, monitor e outras ferramentas.
-- Mini painel do farm, fixo por cima do jogo.
-
-### Sala (antiga aba Discord)
-- **Transmitir:** compartilha a tela com chat, com escolha de resolução e FPS, volume, troca de microfone, volume do mic e redução de ruído. Modos Padrão e Cinema.
-- **Assistir juntos:** fila do YouTube com código da sala. Pausar, pular e avançar valem para todos, e cada pessoa tem o seu próprio volume. Dá para soltar o vídeo numa janelinha.
-- **Navegador:** um navegador dentro do app. A **Janela solta** leva a mesma página, sem recarregar, para uma janelinha fixa por cima do jogo.
-- **Música:**
-  - Controla o Spotify (ou outro player do Windows): tocar e pausar, pular, aleatório, repetir, barra para pular trechos e volume só do app.
-  - **Visuais da capa:** disco girando, barrinhas de som, toca-discos e capa quadrada.
-  - **Letra sincronizada** com tamanho ajustável e efeitos (Karaokê, Neon, Onda, Máquina de escrever, Foco e 3D).
-  - **Buscar** e **Playlists** do Spotify, com login oficial. Com Premium, a música toca direto.
-  - **Mini player solto:** mostra só a música, só a letra, ou as duas, e pode ficar fixo e bem pequeno.
-
-### Loja
-- Planos e cupons, com pagamento por **Pix** (Mercado Pago). A key é liberada sozinha quando o pagamento cai.
-
-### Config
-- **Aparência:** 8 estilos (Neon, Cartoon, Vidro, Arcade, Minimal, Sakura, Cyber e 8-bit), todos com versão escura e clara. Cada estilo tem os seus sons.
-- **Fundo:** imagem, GIF ou cor. GIFs param de animar com o app minimizado.
-- **Música:**
-  - Cor do player: do estilo, uma cor, RGB, fade ou a cor da capa da música.
-  - **Fundo que dança com a música:** partículas, ondas ou aurora.
-- Animações, perfil, status do Discord, privacidade e teclas, sistema, suporte e dados.
+</div>
 
 ---
 
-## Como usar no dia a dia
+## 🎮 Feito para quem joga
 
-| Arquivo | O que faz |
-|---|---|
-| `Abrir Cliente.bat` | Abre o app do cliente pelo código, para testar |
-| `Abrir Admin.bat` | Abre o Admin pelo código |
-| `Gerar Admin exe.bat` | Gera o instalador do Admin |
-| `Publicar atualizacao.bat` | Publica a versão nova do Cliente no GitHub; os clientes atualizam sozinhos |
+- **Arsenal de ferramentas:** macros, mira personalizada (crosshair), booster de desempenho, limpeza do PC, conversor, downloader e monitor de uso, tudo organizado por categoria.
+- **Macro de Fortnite:** reconhece o lobby e as telas do jogo e acompanha o seu farm num **mini painel fixo por cima do jogo**. Funciona só olhando a tela: não lê a memória do jogo e não mexe em anti-cheat.
+- **Seus jogos favoritos** e o que está liberado no momento aparecem logo na tela inicial.
 
-> **Não rode `npm install`.** O Electron já fica em `node_modules`. O `.bat` de publicar pede o token do GitHub na hora e não salva ele em lugar nenhum.
+## 🛠️ Checkup completo do PC
 
-### Para atualizar o projeto com um zip novo
-1. Feche os apps.
-2. Extraia o zip por cima da pasta e escolha **Substituir**.
-3. Abra com `Abrir Cliente.bat` ou `Abrir Admin.bat`.
+O **Atualizador do PC** faz uma varredura no estilo Driver Booster:
 
-### Comandos (para quem usa terminal)
+- Acha **drivers antigos, genéricos ou com problema**: Wi-Fi, rede, placa de vídeo, som, Bluetooth, chipset…
+- Mostra as **atualizações pendentes do Windows**.
+- Lista os **programas desatualizados**.
+- Você marca o que quer e clica em **Atualizar selecionados** ou **Atualizar tudo**.
 
-| Comando | O que faz |
-|---|---|
-| `npm start` | Abre o Cliente |
-| `npm run admin` | Abre o Admin |
-| `npm run build:client` | Gera o instalador do Cliente em `dist/cliente` |
-| `npm run build:admin` | Gera o instalador do Admin em `dist/admin` |
-| `npm run release` | Publica a versão nova do Cliente no GitHub |
+Tudo pelos canais oficiais (Windows Update e site do fabricante), sem programa estranho de terceiros.
 
----
+## 🎵 Música do seu jeito
 
-## O que chega sozinho no cliente
+- Controla o **Spotify** sem sair do app: tocar, pausar, pular, aleatório, repetir, volume só da música e barra para pular trechos.
+- **Letra sincronizada**, igual à do Spotify, com efeitos: **Karaokê, Neon, Onda, Máquina de escrever, Foco e 3D**.
+- **Visuais para a capa:** disco girando, barrinhas de som, toca-discos ou capa clássica.
+- **Busque músicas e abra suas playlists** dentro do app.
+- **Mini player solto:** só a música, só a letra, ou os dois, fixo por cima do jogo e do tamanho que você quiser.
 
-- **Na hora, pelo Supabase:** textos, imagens, programas, status, notas de atualização, keys, bloqueios, horas adicionadas, planos e cupons.
-- **Por atualização automática, pelo GitHub:** mudanças no código, como telas e macros novos. Depois de publicar, o app do cliente baixa sozinho e pede para reiniciar.
+## 🛋️ Sala com os amigos
 
----
+- **Transmita sua tela** com chat, escolhendo a qualidade (até 1440p e 60 FPS), o microfone e o volume.
+- **Assistam YouTube juntos:** fila compartilhada com código da sala. Pausar, pular e avançar valem para todo mundo, e cada um tem o próprio volume.
+- **Navegador embutido** com **janela flutuante**: o vídeo continua por cima do jogo, do mesmo ponto, sem recarregar.
 
-## Supabase
+## 🎨 Visual moderno, do seu jeito
 
-| Arquivo | Quando usar |
-|---|---|
-| `supabase/setup.sql` | Primeira instalação do banco |
-| `supabase/atualizacao-X.sql` | Atualizações do banco; rode cada uma uma vez, na ordem das versões |
-| `supabase/functions/pagamento` | Função do Pix (Mercado Pago, API de Orders) |
+- **8 estilos completos:** Neon, Cartoon, Vidro, Arcade, Minimal, Sakura, Cyber e **8-bit**, todos com **modo escuro e claro**.
+- **Cada estilo tem seus sons:** Neon soa como fliperama, Sakura como vento e sininho, 8-bit como videogame antigo.
+- **Fundo personalizado:** imagem, cor ou **GIF animado**.
+- **Fundo que dança com a música:** partículas, ondas ou aurora reagindo a cada batida.
+- **Cor do player:** RGB, fade, uma cor fixa ou **a cor da capa da música**, que muda a cada faixa.
+- **Foto de perfil em GIF.** Ela para de animar com o app minimizado, para não pesar o seu PC.
 
-Para rodar um SQL: **SQL Editor → New query → colar o arquivo inteiro → Run**.
+## 🚀 Sempre atualizado
 
-O pagamento usa o segredo `MP_ACCESS_TOKEN`, configurado só no Supabase (Edge Functions → Secrets). Ele nunca fica no app.
-
-## Spotify
-
-Login oficial (OAuth com PKCE), sem "client secret". O Client ID fica em `src/main/config.js`.
-
-- O app no painel do Spotify precisa ter o Redirect URI `http://127.0.0.1:43821/callback` e a **Web API** marcada.
-- Em modo de desenvolvimento, o Spotify libera só **5 contas**. Cada uma precisa ser adicionada em **User Management**.
-- Tocar a música escolhida direto exige **Spotify Premium**. Sem Premium, o app abre a música no Spotify.
-- Sem conectar a conta, o resto da Música funciona normal pelos controles do Windows: player, letra, visuais, volume e mini player.
+O FLPD Engine **se atualiza sozinho**: novidades e correções chegam direto no seu app, sem baixar nada de novo. Cada versão vem com notas mostrando o que mudou.
 
 ---
 
-## Estrutura
+## 🔑 Como funciona a ativação
 
-```
-src/main/main.js          processo principal (Admin e Cliente)
-src/main/config.js        endereço e chave pública do Supabase, Client ID do Spotify
-src/main/tools.js         janelas das ferramentas e Atualizador do PC
-src/main/music.js         música pelos controles do Windows, letra e capa
-src/main/spotify.js       login, busca e playlists do Spotify
-src/main/webpane.js       navegador da Sala e janela solta
-src/main/macro/           macros (Fortnite) e scripts do Windows (.ps1)
-src/renderer/app.js       interface principal (Início, Programas, Loja, Config)
-src/renderer/admin.js     telas só do Admin (não vão no instalador do cliente)
-src/renderer/call.js      Transmitir e chat da Sala
-src/renderer/watch.js     Assistir juntos
-src/renderer/web.js       Navegador
-src/renderer/music.js     aba Música, visuais, efeitos da letra e fundo que dança
-src/renderer/skins.css    estilos do app (layouts)
-src/renderer/changelog.js notas de cada versão
-supabase/                 banco de dados e função de pagamento
-builder-client.json       instalador do Cliente (+ GitHub)
-builder-admin.json        instalador do Admin
-```
+**Baixar o FLPD Engine é grátis.** As ferramentas e os recursos especiais são liberados com uma **key de ativação**.
 
----
+- Compre a key **dentro do próprio app**, na Loja, com **Pix**. A liberação é **automática**, assim que o pagamento cai.
+- Tem **cupons de desconto** e ferramentas que ficam **grátis por tempo limitado**, então vale ficar de olho na tela inicial.
+- A key fica ligada ao seu PC.
 
-## Segurança
+<div align="center">
 
-- A chave `publishable` que fica no app só deixa **ler o conteúdo** e **ativar ou conferir keys**. O resto é bloqueado pelo banco (RLS).
-- Só contas que estão na tabela `admins` conseguem editar, gerar keys ou mexer nos clientes.
-- **Nunca** coloque no app nem mande para ninguém:
-  - a senha do banco;
-  - a chave `secret` (service_role) do Supabase;
-  - o token do Mercado Pago;
-  - o token do GitHub;
-  - o Client Secret do Spotify.
-- Os macros não leem a memória dos jogos e não mexem em anti-cheat.
-- O som do PC usado nos visuais e no fundo que dança serve só para desenhar: nada é gravado nem enviado.
+**Baixe, deixe com a sua cara e jogue melhor.** 🎯
+
+</div>
