@@ -4,12 +4,13 @@
 
 # Tudo o que um gamer de PC precisa, num app só.
 
-Ferramentas, macros, música, amigos, rede para jogar junto, sala para assistir em grupo e um checkup completo do PC, com mais de 25 estilos para deixar tudo com a sua cara.
+Ferramentas, macros, música, amigos, rede para jogar junto, sala para assistir em grupo, recompensas todo dia e um checkup completo do PC, com 36 estilos para deixar tudo com a sua cara.
 
 [![Versão](https://img.shields.io/github/v/release/FelpudoFefe/flpd-releases?style=flat-square&label=vers%C3%A3o&color=ff2d55)](https://github.com/FelpudoFefe/flpd-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/FelpudoFefe/flpd-releases/total?style=flat-square&label=downloads&color=9b4dff)](https://github.com/FelpudoFefe/flpd-releases/releases)
 ![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=flat-square&logo=windows&logoColor=white)
-![Estilos](https://img.shields.io/badge/estilos-28-ff7eb6?style=flat-square)
+![Estilos](https://img.shields.io/badge/estilos-36-ff7eb6?style=flat-square)
+![Conquistas](https://img.shields.io/badge/conquistas-32%2B-ffd23f?style=flat-square)
 ![Idioma](https://img.shields.io/badge/idioma-portugu%C3%AAs-009c3b?style=flat-square)
 ![Atualiza sozinho](https://img.shields.io/badge/atualiza-sozinho-23a55a?style=flat-square)
 ![Feito no Brasil](https://img.shields.io/badge/feito_no-Brasil_🇧🇷-ffdf00?style=flat-square&labelColor=009c3b)
@@ -23,7 +24,9 @@ Ferramentas, macros, música, amigos, rede para jogar junto, sala para assistir 
 ## 📑 Navegação
 
 - [✨ Destaques](#-destaques)
-- [🎨 28 estilos](#-28-estilos)
+- [🎨 36 estilos](#-36-estilos)
+- [🎁 Recompensas e conquistas](#-recompensas-e-conquistas)
+- [🪪 Seu perfil](#-seu-perfil)
 - [👥 Amigos](#-amigos)
 - [🌐 Rede LAN](#-rede-lan)
 - [🛋️ Sala](#️-sala)
@@ -41,16 +44,20 @@ Ferramentas, macros, música, amigos, rede para jogar junto, sala para assistir 
 
 | | | |
 |:---:|:---:|:---:|
-| 🎨 **28 estilos** | 👥 **Amigos** | 🌐 **Rede LAN** |
-| Estações, céu, jogos e muito mais, cada um com efeito, fonte e som próprios | Adicione pela Tag, cutuque, chame para a Sala e dê presentes | Jogue Minecraft, Terraria e outros como se estivessem na mesma casa |
+| 🎨 **36 estilos** | 🎁 **Recompensa diária** | 🪪 **Perfil completo** |
+| Estações, céu, jogos e datas comemorativas, cada um com efeito, fonte e som próprios | Pacote todo dia, roleta, sequência e mais de 32 conquistas | Bio, vitrine, mais jogados, molduras, capas animadas e efeitos no nome |
+| 👥 **Amigos** | 🌐 **Rede LAN** | 🎮 **Minigames** |
+| Adicione pela Tag, cutuque, veja há quanto tempo cada um está jogando | Jogue Minecraft, Terraria e outros como se estivessem na mesma casa | 14 jogos rápidos de reflexo, mira, memória e ritmo, com recorde e tags especiais |
 | 🎵 **Música** | 🛋️ **Sala** | 🛠️ **Checkup do PC** |
-| Letra sincronizada, favoritas e fundo que dança na batida | Transmita a tela e assista vídeos junto | Drivers, Windows e programas em dia |
+| Letra sincronizada, favoritas e fundo que dança no grave da música | Transmita a tela e assista vídeos junto | Drivers, Windows e programas em dia |
+| 🏆 **Ranking** | 🖼️ **Modo limpo** | 🔒 **Privacidade** |
+| Quem mais jogou cada jogo, entre amigos ou no FLPD inteiro | Some tudo da tela e fica só o fundo animado | Esconda seus jogos mais jogados do perfil quando quiser |
 
 ---
 
-## 🎨 28 estilos
+## 🎨 36 estilos
 
-Muda tudo de uma vez: cores, formas, fonte dos títulos, efeito do fundo e os sons. Vale também para as janelinhas das ferramentas.
+Muda tudo de uma vez: cores, formas, fonte dos títulos, efeito do fundo e **um som próprio para cada estilo**. Vale também para as janelinhas das ferramentas.
 
 | Grupo | Estilos |
 |---|---|
@@ -59,12 +66,37 @@ Muda tudo de uma vez: cores, formas, fonte dos títulos, efeito do fundo e os so
 | 🌙 **Céu** | **Noite** com a lua na fase que você quiser (ou a lua de hoje), estrelas e nuvens · **Dia** com sol forte e radiante · **Ciclo do dia**, em que o sol cruza a tela, troca com a lua e o céu muda de cor com a hora · **Aurora boreal** · **Espaço** com nebulosas e estrelas cadentes |
 | 🎮 **Jogos** | **Minecraft** com botões de pedra e letra pixelada · **Valorant** · **Fortnite** · **LoL** · **Stardew Valley** · **Genshin** |
 | ✨ **Especiais** | 💻 Hacker com chuva de código · 🌊 Oceano com bolhas · 🌲 Floresta com vaga-lumes · 🌆 Synthwave · ☕ Lo-fi café · 🍬 Doce |
+| 🎉 **Datas especiais** | 🎄 Natal com neve e pisca-pisca · 🎆 Ano Novo com fogos · 🎃 Halloween com morcegos · 🎭 Carnaval com confete · 🐰 Páscoa com ovinhos · 🌽 Festa Junina com bandeirinhas · 💘 Dia dos Namorados com corações. **Só aparecem na época** e dão conquista de evento |
 
 - 🌗 **Escuro e claro** nos estilos que têm os dois modos. Alguns têm modo próprio, como a Noite, e o Ciclo do dia troca sozinho conforme a hora.
 - ✨ **Efeito do fundo:** liga, desliga e escolhe a quantidade de partículas.
 - 🔤 **Fonte de cada estilo**, só nos títulos, para nenhum texto quebrar de linha. Vem junto com o app, então fica igual em qualquer PC.
-- 🔊 **Sons do app:** 19 sons para escolher, de qualquer estilo, com um ▶ para ouvir antes.
+- 🔊 **Sons do app:** cada estilo tem o seu, e dá para usar o som de qualquer um, com um ▶ para ouvir antes.
 - 🖼️ Ainda dá para colocar **fundo com imagem, cor ou GIF** e **foto de perfil em GIF**.
+
+---
+
+## 🎁 Recompensas e conquistas
+
+- 📦 **Pacote do dia:** abra todo dia e ganhe um fragmento. No **7º dia seguido** vem em dobro.
+- 🎰 **Roleta:** junte 5 fragmentos e gire. Os prêmios saem na hora, e **10 giros sem Épico garantem um Épico**.
+- 🏆 **Mais de 45 conquistas** para destravar: reflexo de relâmpago, sequência de um mês, jogador dedicado, LAN party, Fashionista… e **várias secretas** para descobrir sozinho.
+- 🏅 **Tags Especiais:** cada minigame tem uma meta. Bateu, a tag chega na hora com animação e dá para equipar com um clique.
+- 📣 **Indique um amigo:** depois de 3 dias usando o FLPD, vocês dois ganham um bônus.
+- 🛡️ Tudo é sorteado e conferido no servidor, preso à sua Tag: **sem trapaça**.
+
+---
+
+## 🪪 Seu perfil
+
+Clique na sua foto no Início e o seu perfil abre. É ele que os amigos veem quando clicam em você.
+
+- ✍️ **Bio** de até 5 linhas e **vitrine** com 3 conquistas. Tudo se edita numa tela só: clica na categoria e o que você tem abre ao lado, com prévia ao vivo.
+- 🎮 **Mais jogados** de todo o tempo e **em alta nos últimos 14 dias**, com as horas de cada jogo.
+- 🔒 **Privacidade:** esconda o “Mais jogados”, o “Em alta” ou os dois. Os amigos veem um cadeado no lugar.
+- 🗓️ Desde quando você está no FLPD, amigos, sequência de dias e o tempo jogado no total.
+- 🎒 **Coleção:** capas animadas, molduras com brilho e enfeites, nomes em chamas, congelados ou nebulosa, mais de 120 tags, partículas, auras e cutucadas. São 197 itens, do Comum ao **pacote Mítico**.
+- 👉 **Cutucada com a sua cara:** cada cutucada tem animação e som próprios, que o amigo vê e ouve na tela dele.
 
 ---
 
@@ -73,13 +105,15 @@ Muda tudo de uma vez: cores, formas, fonte dos títulos, efeito do fundo e os so
 Seus amigos ficam numa **bolha discreta no canto da tela**: passe o mouse para ver quem está online e clique para abrir a lista.
 
 - 🏷️ **Tag do usuário:** cada pessoa tem o seu **@** único. É por ele que os amigos te acham e adicionam.
-- 🟢 **Status com cor:** Online, Não incomodar ou Invisível, com sua foto (até **GIF animado**) e uma frase para a galera ver.
-- 👀 **O que cada um está fazendo:** o jogo aberto, a música tocando e a Sala em que está. Você escolhe o que mostrar.
+- 🟢 **Status com cor:** Online, Não incomodar ou Invisível, com sua foto (até **GIF animado**) e a sua tag ao lado do nome.
+- 👀 **O que cada um está fazendo:** o jogo aberto (com **há quanto tempo está jogando**), a música tocando e a Sala em que está. Você escolhe o que mostrar.
+- 🪪 **Clique no amigo** para ver o perfil completo dele.
 - 👉 **Cutucar:** chega com som e aviso no PC do amigo, mesmo com o app minimizado.
 - 📞 **Chamar para a Sala:** o amigo recebe uma chamada com toque e entra com um clique.
 - 🎁 **Dar de presente:** mande tempo de FLPD para um amigo, com recadinho. Ele recebe numa caixinha animada e ativa com um clique.
 - 🔕 **Não incomodar de verdade:** sem som, sem aviso e sem cutucadas enquanto estiver ligado.
 - 🙈 **Silenciar, remover ou bloquear** quem você quiser.
+- 🏆 **Ranking:** troque entre **Amigos** e **Global**, escolha um jogo na lista e veja quem mais jogou, com medalha para o top 3 e a sua posição em cada jogo. Tem também o ranking geral, somando tudo.
 
 ---
 
@@ -116,16 +150,20 @@ Um lugar para curtir junto com a galera:
 - 🔎 **Busque músicas e abra suas playlists** dentro do app.
 - 🪟 **Mini player solto:** só a música, só a letra, ou os dois, fixo por cima do jogo.
 - 🌈 **Cor do player:** RGB, fade, uma cor fixa ou a **cor da capa** da música.
-- 💃 **Fundo que dança:** 13 efeitos reagindo a cada batida, como Equalizador, Hiperespaço, Fogos, Confete, Synthwave e o modo **Surpresa**, que muda a cada música.
+- 💃 **Fundo que dança:** 13 efeitos que seguem o grave de verdade: batida forte faz tudo pulsar e crescer, parte calma mexe pouco. Tem Equalizador, Hiperespaço, Fogos, Confete, Synthwave e o modo **Surpresa**, que muda a cada música. A intensidade pode ser automática (pelo volume) ou do seu jeito.
+- 🖼️ **Modo limpo:** um clique e some tudo da tela, ficando só o fundo animado. Um botãozinho no canto (ou Esc) traz tudo de volta.
 
 ---
 
 ## 🎮 Jogos e ferramentas
 
 - 🗂️ **Meus jogos:** acha os jogos instalados de todos os launchers do PC e abre cada um pelo lugar certo.
-- 🧰 **Arsenal de ferramentas:** macros, mira personalizada (crosshair), booster de desempenho, limpeza do PC, conversor, downloader e monitor de uso, tudo organizado por categoria.
-- 🕹️ **Macros para vários jogos:** cada macro reconhece as telas do seu jogo. Os de farm AFK mostram tudo num **mini painel fixo por cima do jogo**.
-- 🚀 **Game Booster:** fecha o que pesa e dá **prioridade alta para o jogo aberto**.
+- 🧰 **Arsenal:** tudo numa grade só, sem ficar rolando para o lado. As categorias ficam na esquerda e o detalhe de cada ferramenta na direita. **Fixe as favoritas** e veja o que é **Novo** e o que está **Grátis agora**.
+- 🕹️ **Macros organizados por jogo:** entre na pasta do jogo e veja os macros dele. Cada macro reconhece as telas do jogo, e os de farm AFK mostram tudo num **mini painel fixo por cima do jogo**.
+- 🎯 **Calculadora de sensibilidade:** leve a mesma mira de um jogo para o outro, com cm/360° exato. Valorant, CS2, Fortnite, Apex, Overwatch 2, Rainbow Six, Minecraft e mais.
+- 🎮 **Minigames:** Duelo, Alvo Certo, Cobrinha, Torre, Pescaria, Cofre, Batida e mais, 14 no total, com partidas rápidas de 30 segundos. Quanto mais pontos e mais longe você vai, mais rende, e cada jogo tem uma tag especial para quem bate a meta.
+- ✂️ **Cortar vídeo e áudio:** começo e fim com precisão, fade e volume, salvando uma cópia.
+- 🚀 **Game Booster:** fecha o que pesa e dá **prioridade alta para o jogo aberto**. Pode **ligar sozinho quando você abrir um jogo**.
 - ⌨️ **Teclas do seu jeito:** troque teclas e crie atalhos para ligar e pausar os macros.
 
 > 🛡️ Os macros funcionam olhando a tela, como uma pessoa faria: **não leem a memória dos jogos e não mexem em anti-cheat.**
@@ -150,7 +188,7 @@ Marque o que quiser e clique em **Atualizar selecionados** ou **Atualizar tudo**
 
 - 💬 **Frases por tema:** escolha de onde vêm as frases do Início, como Games, Minecraft, Valorant, Stardew, Anime, Memes, Motivação e mais de 20 temas. Pode **misturar tudo**, **alternar entre os temas** ou escrever **as suas próprias**.
 - 🎵 **Música no Início:** a faixa fica fininha quando nada está tocando e cresce quando você dá play.
-- 🎁 **Rotação grátis:** ferramentas liberadas sem key aparecem em cartões, com o tempo que falta.
+- 🎁 **Pacote do dia** e **rotação grátis** logo na primeira tela.
 - 🗂️ Seus jogos favoritos e as novidades de cada versão, tudo na primeira tela.
 
 ---
@@ -173,7 +211,8 @@ Marque o que quiser e clique em **Atualizar selecionados** ou **Atualizar tudo**
 2. 🖱️ Abra o arquivo e siga a instalação.
 3. 🏷️ Na primeira vez, crie seu perfil: nome, **Tag** e foto.
 4. 🎨 Escolha seu estilo em **Configurações → Aparência**.
-5. 🎉 Pronto! O tour mostra onde fica cada coisa.
+5. 🎁 Abra o seu primeiro **pacote do dia** no Início.
+6. 🎉 Pronto! O tour mostra onde fica cada coisa.
 
 > 💡 Depois de instalado, você não precisa baixar de novo: o FLPD se atualiza sozinho.
 
@@ -204,7 +243,7 @@ Sim. Para aparecer na sua lista, cutucar, entrar na Sala e jogar pela Rede LAN, 
 <details>
 <summary><b>Consigo trocar minha Tag?</b></summary>
 
-Sim, em Configurações → Perfil, a cada 14 dias.
+Sim, em Configurações → Conta → Perfil, a cada 14 dias (a cada 7 para quem é Premium).
 </details>
 
 <details>
@@ -214,9 +253,9 @@ Não. Os efeitos foram feitos para pesar pouco, desaceleram quando o app está e
 </details>
 
 <details>
-<summary><b>Tem coisa que precisa de key?</b></summary>
+<summary><b>O que é o Usuário Premium?</b></summary>
 
-Algumas ferramentas especiais são liberadas com uma key, que dá para ativar dentro do próprio app. De tempos em tempos tem ferramentas liberadas de graça, então vale ficar de olho na tela inicial.
+É o jeito de liberar as ferramentas especiais e uns mimos a mais, como os Minigames, a Roleta Premium da Coleção e estilos exclusivos. Dá para virar Premium dentro do próprio app, e de tempos em tempos tem ferramenta liberada de graça para todo mundo, então vale ficar de olho na tela inicial.
 </details>
 
 ---
