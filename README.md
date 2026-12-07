@@ -47,11 +47,13 @@ Ferramentas, macros, música, amigos, rede para jogar junto, sala para assistir 
 | 🎨 **36 estilos** | 🎁 **Recompensa diária** | 🪪 **Perfil completo** |
 | Estações, céu, jogos e datas comemorativas, cada um com efeito, fonte e som próprios | Pacote todo dia, roleta, sequência e mais de 32 conquistas | Bio, vitrine, mais jogados, molduras, capas animadas e efeitos no nome |
 | 👥 **Amigos** | 🌐 **Rede LAN** | 🎮 **Minigames** |
-| Adicione pela Tag, cutuque, veja há quanto tempo cada um está jogando | Jogue Minecraft, Terraria e outros como se estivessem na mesma casa | 14 jogos rápidos de reflexo, mira, memória e ritmo, com recorde e tags especiais |
+| Adicione pela Tag, cutuque, veja há quanto tempo cada um está jogando | Jogue Minecraft, Terraria e outros como se estivessem na mesma casa | 15 jogos rápidos de reflexo, mira, memória, palavras e ritmo, com recorde, tags especiais e a Arena da Sorte |
 | 🎵 **Música** | 🛋️ **Sala** | 🛠️ **Checkup do PC** |
 | Letra sincronizada, favoritas e fundo que dança no grave da música | Transmita a tela e assista vídeos junto | Drivers, Windows e programas em dia |
 | 🏆 **Ranking** | 🖼️ **Modo limpo** | 🔒 **Privacidade** |
-| Quem mais jogou cada jogo, entre amigos ou no FLPD inteiro | Some tudo da tela e fica só o fundo animado | Esconda seus jogos mais jogados do perfil quando quiser |
+| Recordes dos minigames, tempo de jogo e de música, entre amigos ou no FLPD inteiro | Some tudo da tela e fica só o fundo animado | Esconda seus jogos mais jogados do perfil quando quiser |
+| 🎛️ **Soundboard** | 🖥️ **Acesso remoto** | 🌈 **RGB do PC** |
+| Seus sons num clique ou numa tecla, e dá para mandar para a call | Jogue no PC de um amigo, com controle, mouse e teclado | Todas as luzes do PC num lugar só, com efeitos |
 
 ---
 
@@ -95,7 +97,7 @@ Clique na sua foto no Início e o seu perfil abre. É ele que os amigos veem qua
 - 🎮 **Mais jogados** de todo o tempo e **em alta nos últimos 14 dias**, com as horas de cada jogo.
 - 🔒 **Privacidade:** esconda o “Mais jogados”, o “Em alta” ou os dois. Os amigos veem um cadeado no lugar.
 - 🗓️ Desde quando você está no FLPD, amigos, sequência de dias e o tempo jogado no total.
-- 🎒 **Coleção:** capas animadas, molduras com brilho e enfeites, nomes em chamas, congelados ou nebulosa, mais de 120 tags, partículas, auras e cutucadas. São 197 itens, do Comum ao **pacote Mítico**.
+- 🎒 **Coleção:** dá para ver como fica qualquer item no seu perfil antes de ganhar. Capas animadas, molduras com brilho e enfeites, nomes em chamas, congelados, nebulosa ou sombra, mais de 120 tags, partículas, auras e cutucadas. São 233 itens, do Comum ao **pacote Mítico**.
 - 👉 **Cutucada com a sua cara:** cada cutucada tem animação e som próprios, que o amigo vê e ouve na tela dele.
 
 ---
@@ -113,7 +115,7 @@ Seus amigos ficam numa **bolha discreta no canto da tela**: passe o mouse para v
 - 🎁 **Dar de presente:** mande tempo de FLPD para um amigo, com recadinho. Ele recebe numa caixinha animada e ativa com um clique.
 - 🔕 **Não incomodar de verdade:** sem som, sem aviso e sem cutucadas enquanto estiver ligado.
 - 🙈 **Silenciar, remover ou bloquear** quem você quiser.
-- 🏆 **Ranking:** troque entre **Amigos** e **Global**, escolha um jogo na lista e veja quem mais jogou, com medalha para o top 3 e a sua posição em cada jogo. Tem também o ranking geral, somando tudo.
+- 🏆 **Ranking:** dois rankings em um. Em **Minigames do FLPD**, veja o recorde de cada um dos 14 minigames; em **Jogos de fora**, quem mais jogou. Troque entre **Amigos** e **Global**, com medalha para o top 3 e a sua posição. Entre amigos aparecem os jogos mais jogados da turma; no Global vale o tempo total.
 
 ---
 
@@ -138,6 +140,7 @@ Um lugar para curtir junto com a galera:
 | 🍿 **Assistir juntos** | Fila de vídeos com código da sala. Pausar, pular e avançar valem para todo mundo, e cada um tem seu volume |
 | 🌐 **Navegador** | Um navegador dentro do app, com **janela flutuante** que fica por cima do jogo |
 | 🎵 **Música** | O seu player completo, com letra, favoritas e playlists |
+| 🖥️ **Acesso remoto** | Veja e use o PC de um amigo, na resolução dele, até **60 FPS**. Ele aceita e escolhe o que você pode usar: **controle, mouse e teclado**. Dá para liberar amigos de confiança para entrar sem pedir, e uma tecla de emergência corta tudo na hora |
 
 ---
 
@@ -150,7 +153,7 @@ Um lugar para curtir junto com a galera:
 - 🔎 **Busque músicas e abra suas playlists** dentro do app.
 - 🪟 **Mini player solto:** só a música, só a letra, ou os dois, fixo por cima do jogo.
 - 🌈 **Cor do player:** RGB, fade, uma cor fixa ou a **cor da capa** da música.
-- 💃 **Fundo que dança:** 13 efeitos que seguem o grave de verdade: batida forte faz tudo pulsar e crescer, parte calma mexe pouco. Tem Equalizador, Hiperespaço, Fogos, Confete, Synthwave e o modo **Surpresa**, que muda a cada música. A intensidade pode ser automática (pelo volume) ou do seu jeito.
+- 💃 **Fundo que dança:** 13 efeitos que seguem o grave de verdade (só com o som de verdade, nada de animação fingida, e um painel mostra o volume e os graves ao vivo): batida forte faz tudo pulsar e crescer, parte calma mexe pouco. Tem Equalizador, Hiperespaço, Fogos, Confete, Synthwave e o modo **Surpresa**, que muda a cada música. A intensidade pode ser automática (pelo volume) ou do seu jeito.
 - 🖼️ **Modo limpo:** um clique e some tudo da tela, ficando só o fundo animado. Um botãozinho no canto (ou Esc) traz tudo de volta.
 
 ---
@@ -161,10 +164,13 @@ Um lugar para curtir junto com a galera:
 - 🧰 **Arsenal:** tudo numa grade só, sem ficar rolando para o lado. As categorias ficam na esquerda e o detalhe de cada ferramenta na direita. **Fixe as favoritas** e veja o que é **Novo** e o que está **Grátis agora**.
 - 🕹️ **Macros organizados por jogo:** entre na pasta do jogo e veja os macros dele. Cada macro reconhece as telas do jogo, e os de farm AFK mostram tudo num **mini painel fixo por cima do jogo**.
 - 🎯 **Calculadora de sensibilidade:** leve a mesma mira de um jogo para o outro, com cm/360° exato. Valorant, CS2, Fortnite, Apex, Overwatch 2, Rainbow Six, Minecraft e mais.
-- 🎮 **Minigames:** Duelo, Alvo Certo, Cobrinha, Torre, Pescaria, Cofre, Batida e mais, 14 no total, com partidas rápidas de 30 segundos. Quanto mais pontos e mais longe você vai, mais rende, e cada jogo tem uma tag especial para quem bate a meta.
+- 🎮 **Minigames:** Duelo, Alvo Certo, Cobrinha, Torre, Pescaria, Cofre, Batida, Desvenda (palavras de 6 letras) e mais, 15 no total, com partidas rápidas de 30 segundos. Quanto mais pontos e mais longe você vai, mais rende, e cada jogo tem uma tag especial para quem bate a meta. No Duelo vale o reflexo: a média de reação em ms, e quanto menor, melhor.
+- 🎲 **Arena da Sorte:** Cara ou Coroa, Roleta de Cores, Chuva de Pinos, Caça-níquel, Foguete e Blackjack, apostando os fragmentos dourados. Sorteio justo, com aposta de até 30 por partida.
+- 🎛️ **Soundboard:** seus sons num clique ou numa tecla de atalho (funciona com o app minimizado), com volume de cada um. Ficam guardados só no seu PC e podem ir para a call junto com o seu microfone.
+- 🌈 **RGB do PC:** placa-mãe, memória, cooler, teclado, mouse e fitas de LED de várias marcas num lugar só: cor fixa, respirar, duas cores, arco-íris e onda.
 - ✂️ **Cortar vídeo e áudio:** começo e fim com precisão, fade e volume, salvando uma cópia.
 - 🚀 **Game Booster:** fecha o que pesa e dá **prioridade alta para o jogo aberto**. Pode **ligar sozinho quando você abrir um jogo**.
-- ⌨️ **Teclas do seu jeito:** troque teclas e crie atalhos para ligar e pausar os macros.
+- ⌨️ **Teclas do seu jeito:** troque teclas e crie atalhos para ligar e pausar os macros (em Configurações → Teclas).
 
 > 🛡️ Os macros funcionam olhando a tela, como uma pessoa faria: **não leem a memória dos jogos e não mexem em anti-cheat.**
 
