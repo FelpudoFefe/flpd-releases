@@ -153,7 +153,7 @@ Um lugar para curtir junto com a galera:
 - 🔎 **Busque músicas e abra suas playlists** dentro do app.
 - 🪟 **Mini player solto:** só a música, só a letra, ou os dois, fixo por cima do jogo.
 - 🌈 **Cor do player:** RGB, fade, uma cor fixa ou a **cor da capa** da música.
-- 💃 **Fundo que dança:** 13 efeitos que seguem o grave de verdade (só com o som de verdade, nada de animação fingida, e um painel mostra o volume e os graves ao vivo): batida forte faz tudo pulsar e crescer, parte calma mexe pouco. Tem Equalizador, Hiperespaço, Fogos, Confete, Synthwave e o modo **Surpresa**, que muda a cada música. A intensidade pode ser automática (pelo volume) ou do seu jeito.
+- 💃 **Fundo que dança:** 13 efeitos que seguem o grave de verdade (só com o som de verdade, nada de animação fingida, e um painel mostra o volume e os graves ao vivo): batida forte faz tudo pulsar e crescer, parte calma mexe pouco. Tem Equalizador, Hiperespaço, Fogos, Confete, Synthwave e o modo **Surpresa**, que muda a cada música. A intensidade pode ser automática (pelo volume) ou do seu jeito, e você escolhe de onde vem o som: automático, uma saída de som específica ou só o programa que está tocando.
 - 🖼️ **Modo limpo:** um clique e some tudo da tela, ficando só o fundo animado. Um botãozinho no canto (ou Esc) traz tudo de volta.
 
 ---
