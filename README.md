@@ -138,7 +138,7 @@ Um lugar para curtir junto com a galera:
 |---|---|
 | 📺 **Transmitir** | Compartilhe sua tela com chat, até **1440p a 60 FPS**, com escolha de microfone, volume e redução de ruído |
 | 🍿 **Assistir juntos** | Fila de vídeos com código da sala. Pausar, pular e avançar valem para todo mundo, e cada um tem seu volume |
-| 🌐 **Navegador** | Um navegador dentro do app, com **janela flutuante** que fica por cima do jogo |
+| 🌐 **Navegador** | Navegador dentro do app com **tela cheia**, **bloqueador de anúncios**, **Modo filme** para Netflix, Crunchyroll e Prime, **janela flutuante** por cima do jogo e botão para **transmitir só a página** na sala |
 | 🎵 **Música** | O seu player completo, com letra, favoritas e playlists |
 | 🖥️ **Acesso remoto** | Veja e use o PC de um amigo, na resolução dele, até **60 FPS**. Ele aceita e escolhe o que você pode usar: **controle, mouse e teclado**. Dá para liberar amigos de confiança para entrar sem pedir, e uma tecla de emergência corta tudo na hora |
 
@@ -222,7 +222,18 @@ Marque o que quiser e clique em **Atualizar selecionados** ou **Atualizar tudo**
 
 > 💡 Depois de instalado, você não precisa baixar de novo: o FLPD se atualiza sozinho.
 
-**Requisitos:** Windows 10 ou 11 (64 bits) e internet para amigos, Sala, Rede LAN e atualizações.
+### 💻 Requisitos de sistema
+
+| | **MÍNIMOS** | **RECOMENDADOS** |
+|---|---|---|
+| **SO** | Windows 10 64 bits (versão 2004 ou mais nova) | Windows 11 64 bits |
+| **Processador** | Intel Core i3-6100 / AMD Ryzen 3 1200 | Intel Core i5-10400 / AMD Ryzen 5 3600 ou superior |
+| **Memória** | 8 GB de RAM | 16 GB de RAM |
+| **Placa de vídeo** | NVIDIA GeForce GTX 750 Ti / AMD Radeon RX 460 / Intel UHD 620 | NVIDIA GeForce GTX 1660 Super ou RTX 3050 / AMD Radeon RX 6600 ou superior |
+| **DirectX** | Versão 11 | Versão 12 |
+| **Rede** | Conexão de internet banda larga | Banda larga com 10 Mbps de upload ou mais |
+| **Armazenamento** | 1 GB de espaço disponível | 2 GB de espaço disponível em SSD |
+| **Outras observações** | Transmissão de tela e acesso remoto em até 720p / 30 FPS | Transmissão de tela e acesso remoto em 1080p / 60 FPS. Placas com codificador de vídeo (NVIDIA NVENC, AMD VCE ou Intel Quick Sync) deixam a transmissão mais leve para o jogo |
 
 ---
 
