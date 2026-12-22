@@ -26,7 +26,7 @@ Grave seus clipes, jogue com os amigos, assista junto, ouça música com letra e
 | 🎬 **Captura** | 👥 **Amigos** | 🛋️ **Sala** |
 | Grave a tela e salve os últimos minutos com um atalho, pela placa de vídeo | Tag única, status, cutucadas e o que cada um está jogando | Transmita a tela, assista vídeos junto e use o PC de um amigo |
 | 🎵 **Música** | 🎮 **Minigames** | 🏆 **Ranking** |
-| Letra sincronizada, letra flutuante por cima do jogo e fundo que dança | 15 jogos rápidos e a Arena da Sorte | 5 rankings, com moldura exclusiva para o 1º lugar |
+| Letra sincronizada, letra flutuante por cima do jogo e fundo que dança | 15 jogos rápidos e a Arena da Sorte | 6 rankings, com moldura exclusiva para o 1º lugar |
 | 🎨 **36 estilos** | 🎁 **Recompensas** | 🛠️ **PC em dia** |
 | Cada um com efeito, fonte e som próprios | Pacote diário, roleta e mais de 45 conquistas | Drivers, Windows e programas, num clique |
 
@@ -60,7 +60,7 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 | | |
 |---|---|
 | 📺 **Transmitir** | Sua tela para os amigos, até **1440p a 60 FPS**, com chat |
-| 🍿 **Assistir juntos** | Fila de vídeos em que pausar e pular valem para todo mundo |
+| 🍿 **Assistir juntos** | Fila de vídeos sem anúncio, em que pausar, pular, legenda, velocidade e áudio valem para todo mundo |
 | 🌐 **Navegador** | Com bloqueador de anúncios, janela flutuante e **Modo filme** para sites de filmes e séries |
 | 🖥️ **Acesso remoto** | Use o PC de um amigo com controle, mouse e teclado. Ele escolhe o que libera |
 | 🌐 **Rede LAN** | Jogue Minecraft, Terraria e outros como se estivessem na mesma casa |
@@ -69,8 +69,8 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 
 ## 🎵 Música
 
-- ▶️ Controle a música do PC sem sair do app, com favoritas e playlists.
-- 🎤 **Letra sincronizada** com efeitos e uma **janelinha da letra** que fica por cima do jogo, deixa o clique passar e some quando o mouse sai.
+- ▶️ Aba própria no menu: controle a música do PC sem sair do app, com favoritas e playlists.
+- 🎤 **Letra sincronizada** com efeitos e uma **janelinha da letra** que fica por cima do jogo, deixa o clique passar, some quando o mouse sai e encosta no canto da tela que você escolher.
 - 💃 **Fundo que dança** no ritmo de verdade da música, com intensidade de 0 a 100%.
 - 🖼️ **Modo limpo:** some tudo e fica só o fundo animado.
 
@@ -79,10 +79,19 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 ## 🎮 Jogos e ferramentas
 
 - 🗂️ **Meus jogos:** os jogos de todos os launchers num lugar só.
-- 🧰 **Arsenal:** macros separados por jogo, ferramentas e desempenho, com favoritas.
-- 🎯 Calculadora de sensibilidade · 🎛️ Soundboard · 🌈 RGB do PC · ✂️ Cortar vídeo · 🚀 Game Booster.
-- 🎮 **Minigames** de reflexo, mira, memória, palavras e ritmo, com meta e tag especial. Os **Externos** trazem jogos de navegador com volume próprio e sem anúncio.
-- 🏆 **Ranking** de Minigames, Externos, Jogos, Músicas e Total, entre amigos ou global. O 1º lugar global de cada um ganha uma **moldura exclusiva** (e perde se cair).
+- 🎁 **Jogos grátis da Epic no automático:** o macro resgata sozinho os jogos “Grátis agora” nos dias e no horário que você marcar.
+- 🧍 **Anti-AFK no Roblox:** mexe a câmera de tempos em tempos para você não cair da sala, sem atrapalhar o que você está fazendo.
+- 🛒 **Loja do Valorant no automático:** o macro abre o jogo, tira print da Loja e dos Acessórios e fecha, nos dias e no horário que você marcar.
+- 🧰 **Arsenal:** tudo separado em abas (Macros, Programas, Jogos, Desempenho, Rede, Mídia, Sistema e Ferramentas), com favoritas e as novidades primeiro.
+- 🎯 Calculadora de sensibilidade · 🎛️ Soundboard · 🌈 RGB do PC · ✂️ Cortar vídeo · 🚀 Game Booster · 📊 Monitor do PC com a lista de programas, igual ao Gerenciador de Tarefas.
+- 🔢 **Mostrador de FPS** no canto do jogo, do jeito que você quiser · 📶 Teste de velocidade da internet · ⌨️ Teste de teclado, mouse (Hz e CPS) e controle (drift) · 🖥️ Teste de monitor · 🔗 Links seguros · ✉️ E-mail descartável.
+- 🩺 **Saúde do PC** peça por peça · ⚡ Consumo de energia e a fonte certa · 🔌 Dispositivos conectados com apelidos · 🗑️ Desinstalador que limpa as sobras · 🔎 Busca Rápida de arquivos.
+- 🆚 **Comparar PC e celular** lado a lado · 🎯 **Meu PC roda?** com FPS estimado · 🎤 Separador de voz com IA.
+- 🛡️ **VirusTotal** dentro do app: arquivo, link ou hash em mais de 70 antivírus · 🪟 Ativação do Windows com passo a passo.
+- 📲 **Transferência PC ↔ celular** por QR Code · 📷 **Celular como webcam** · 💾 Pendrive bootável · ⏰ Ligar e desligar o PC agendado.
+- ⛏️ **Host de Minecraft:** crie o servidor do seu Minecraft, com ou sem mods (Forge, NeoForge, Fabric, Paper), num passo a passo, com console, admins e checagem de mods · 🔥 **Promoções e Cupons** nas lojas do Brasil, com rastreador de preço.
+- 🎮 **Minigames** de reflexo, mira, memória, palavras, ritmo e conhecimento (como **Qual o Maior?**), com meta e tag especial. Os **Externos** trazem jogos de navegador com volume próprio e sem anúncio.
+- 🏆 **Ranking** de Minigames, Externos, Jogos, Músicas, Vídeos e Total, entre amigos ou global. O 1º lugar global de cada um ganha uma **moldura exclusiva** (e perde se cair).
 - ⌨️ **Keybind:** troque teclas e escolha os atalhos dos macros e da Captura.
 
 > 🛡️ Os macros olham a tela e apertam teclas, como uma pessoa faria: **não leem a memória dos jogos e não mexem em anti-cheat.**
@@ -91,7 +100,7 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 
 ## 🎨 Do seu jeito
 
-- 🎨 **36 estilos:** clássicos, estações, céu (com lua de verdade e ciclo do dia), jogos, especiais e datas comemorativas que só aparecem na época.
+- 🎨 **36 estilos:** clássicos, estações, céu (com lua de verdade e ciclo do dia), especiais e datas comemorativas que só aparecem na época. Os **temas de jogos** saem como prêmio na **Roleta Premium**, cada um com o seu som.
 - 🖼️ Fundo com imagem, cor ou GIF e foto de perfil animada.
 - 🎁 **Pacote do dia**, roleta com Épico garantido e **mais de 45 conquistas**, algumas secretas.
 - 💬 Frases no Início de mais de 20 temas, com os memes do momento.
@@ -102,7 +111,7 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 
 - 🔄 **Atualiza sozinho**, com as novidades de cada versão.
 - 🪶 Minimizado, os efeitos e animações param, e só segue o que precisa (chamada, transmissão e Captura).
-- 🪟 **Abre junto com o Windows**, já minimizado (dá para desligar), e pode ficar na bandeja.
+- 🪟 **Abre junto com o Windows** (dá para desligar) e pode ficar **em segundo plano**, fora da barra de tarefas: pare o mouse no canto de cima à esquerda da tela e ele aparece.
 - 💬 **Suporte dentro do app** e um **tour** para quem está começando.
 
 ---
