@@ -4,7 +4,7 @@
 
 # Tudo o que um gamer de PC precisa, num app só.
 
-Grave seus clipes, jogue com os amigos, assista junto, ouça música com letra e deixe o PC em dia, com 36 estilos para deixar tudo com a sua cara.
+Grave seus clipes, jogue com os amigos, assista junto, ouça música com letra e deixe o PC em dia, com 37 estilos para deixar tudo com a sua cara.
 
 [![Versão](https://img.shields.io/github/v/release/FelpudoFefe/flpd-releases?style=flat-square&label=vers%C3%A3o&color=ff2d55)](https://github.com/FelpudoFefe/flpd-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/FelpudoFefe/flpd-releases/total?style=flat-square&label=downloads&color=9b4dff)](https://github.com/FelpudoFefe/flpd-releases/releases)
@@ -25,9 +25,9 @@ Grave seus clipes, jogue com os amigos, assista junto, ouça música com letra e
 |:---:|:---:|:---:|
 | 🎬 **Captura** | 👥 **Amigos** | 🛋️ **Sala** |
 | Grave a tela e salve os últimos minutos com um atalho, pela placa de vídeo | Tag única, status, cutucadas e o que cada um está jogando | Transmita a tela, assista vídeos junto e use o PC de um amigo |
-| 🎵 **Música** | 🎮 **Minigames** | 🏆 **Ranking** |
+| 🎵 **Música** | 🎮 **Minigames** | 🏆 **Ranking** e 🏟️ **Torneios** |
 | Letra sincronizada, letra flutuante por cima do jogo e fundo que dança | 15 jogos rápidos e a Arena da Sorte | 6 rankings, com moldura exclusiva para o 1º lugar |
-| 🎨 **36 estilos** | 🎁 **Recompensas** | 🛠️ **PC em dia** |
+| 🎨 **37 estilos** | 🎁 **Recompensas** | 🛠️ **PC em dia** |
 | Cada um com efeito, fonte e som próprios | Pacote diário, roleta e mais de 45 conquistas | Drivers, Windows e programas, num clique |
 
 ---
@@ -37,7 +37,7 @@ Grave seus clipes, jogue com os amigos, assista junto, ouça música com letra e
 Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 
 - ⏪ **Últimos minutos:** sempre gravando em segundo plano. Aconteceu algo épico? Um atalho salva o clipe. Você escolhe o tempo, de 10 em 10 segundos, até 5 minutos.
-- ⏺️ **Gravar tela** e 📷 **print** com atalho, com o som do PC e o seu microfone (liga e desliga na hora).
+- ⏺️ **Gravar tela** e 📷 **print** com atalho, com o som do PC e o seu microfone (liga e desliga na hora). Grava por horas sem cortar.
 - 📁 **Organizado sozinho:** cada jogo ganha a sua pasta (Fortnite, Rocket League, Desktop…), e a galeria mostra tudo com miniatura.
 - 🪶 **Quase não pesa:** quem grava é a placa de vídeo (NVIDIA, AMD ou Intel), não o processador.
 - 📦 **Comprimir antes de salvar** (opcional): clipes com mais ou menos metade do tamanho.
@@ -51,6 +51,7 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 - 👀 Veja o jogo de cada um (e há quanto tempo está jogando), a música e a Sala em que está.
 - 👉 **Cutuque**, **chame para a Sala** com toque de chamada ou **dê tempo de FLPD de presente**.
 - 🪪 **Perfil** com bio, vitrine de conquistas, jogos mais jogados e itens da Coleção: capas animadas, molduras, efeitos no nome, tags e auras.
+- 🔎 Viu alguém no Ranking? Abra o perfil e mande o **pedido de amizade** dali mesmo.
 - 🔒 Esconda o que quiser do perfil e use **Não incomodar** de verdade.
 
 ---
@@ -79,9 +80,9 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 ## 🎮 Jogos e ferramentas
 
 - 🗂️ **Meus jogos:** os jogos de todos os launchers num lugar só.
-- 🎁 **Jogos grátis da Epic no automático:** o macro resgata sozinho os jogos “Grátis agora” nos dias e no horário que você marcar.
+- 🎁 **Jogos grátis da Epic no automático:** o macro resgata sozinho os jogos grátis nos dias e no horário que você marcar, e só confirma quando o total é R$ 0,00. Tem a lista de tudo que ele pegou, com capa, data e o **total economizado**.
 - 🧍 **Anti-AFK no Roblox:** mexe a câmera de tempos em tempos para você não cair da sala, sem atrapalhar o que você está fazendo.
-- 🛒 **Loja do Valorant no automático:** o macro abre o jogo, tira print da Loja e dos Acessórios e fecha, nos dias e no horário que você marcar.
+- 🛒 **Loja do Valorant no automático:** o macro abre o jogo, tira print da Loja e dos Acessórios e fecha (o Riot Client também, se ele estava fechado), nos dias e no horário que você marcar.
 - 🧰 **Arsenal:** tudo separado em abas (Macros, Programas, Jogos, Desempenho, Rede, Mídia, Sistema e Ferramentas), com favoritas e as novidades primeiro.
 - 🎯 Calculadora de sensibilidade · 🎛️ Soundboard · 🌈 RGB do PC · ✂️ Cortar vídeo · 🚀 Game Booster · 📊 Monitor do PC com a lista de programas, igual ao Gerenciador de Tarefas.
 - 🔢 **Mostrador de FPS** no canto do jogo, do jeito que você quiser · 📶 Teste de velocidade da internet · ⌨️ Teste de teclado, mouse (Hz e CPS) e controle (drift) · 🖥️ Teste de monitor · 🔗 Links seguros · ✉️ E-mail descartável.
@@ -91,6 +92,7 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 - 📲 **Transferência PC ↔ celular** por QR Code · 📷 **Celular como webcam** · 💾 Pendrive bootável · ⏰ Ligar e desligar o PC agendado.
 - ⛏️ **Host de Minecraft:** crie o servidor do seu Minecraft, com ou sem mods (Forge, NeoForge, Fabric, Paper), num passo a passo, com console, admins e checagem de mods · 🔥 **Promoções e Cupons** nas lojas do Brasil, com rastreador de preço.
 - 🎮 **Minigames** de reflexo, mira, memória, palavras, ritmo e conhecimento (como **Qual o Maior?**), com meta e tag especial. Os **Externos** trazem jogos de navegador com volume próprio e sem anúncio.
+- 🏟️ **Torneios** por jogo, com inscrição, agenda e chaves (em breve: peça o lembrete no app).
 - 🏆 **Ranking** de Minigames, Externos, Jogos, Músicas, Vídeos e Total, entre amigos ou global. O 1º lugar global de cada um ganha uma **moldura exclusiva** (e perde se cair).
 - ⌨️ **Keybind:** troque teclas e escolha os atalhos dos macros e da Captura.
 
@@ -100,8 +102,10 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 
 ## 🎨 Do seu jeito
 
-- 🎨 **36 estilos:** clássicos, estações, céu (com lua de verdade e ciclo do dia), especiais e datas comemorativas que só aparecem na época. Os **temas de jogos** saem como prêmio na **Roleta Premium**, cada um com o seu som.
+- 🎨 **37 estilos:** clássicos, estações, céu (com lua de verdade e ciclo do dia), especiais e datas comemorativas que só aparecem na época. Os **temas de jogos** saem como prêmio na **Roleta Premium**, cada um com o seu som.
 - 🖼️ Fundo com imagem, cor ou GIF e foto de perfil animada.
+- 🔊 **Abertura com som**, que muda nas datas comemorativas (Natal, Ano Novo, Carnaval, Halloween e outras) e no **aniversário do FLPD**, com moldura exclusiva para quem abrir no dia. Cada abertura que você vê fica liberada para você escolher. E tem uma **Secreta** que quase ninguém vê. 👀
+- 🦋 Estilo **Borboleta**: floresta à noite com borboletas batendo as asas.
 - 🎁 **Pacote do dia**, roleta com Épico garantido e **mais de 45 conquistas**, algumas secretas.
 - 💬 Frases no Início de mais de 20 temas, com os memes do momento.
 
