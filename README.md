@@ -113,7 +113,7 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 
 ## 🖥️ Leve e discreto
 
-- 🔄 **Atualiza sozinho**, com as novidades de cada versão.
+- 🔄 **Atualiza sozinho**, com uma tela animada de foguete, dicas enquanto baixa e as novidades de cada versão.
 - 🪶 Minimizado, os efeitos e animações param, e só segue o que precisa (chamada, transmissão e Captura).
 - 🪟 **Abre junto com o Windows** (dá para desligar) e pode ficar **em segundo plano**, fora da barra de tarefas: pare o mouse no canto de cima à esquerda da tela e ele aparece.
 - 💬 **Suporte dentro do app** e um **tour** para quem está começando.
@@ -122,7 +122,7 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 
 ## 🚀 Como instalar
 
-1. ⬇️ Baixe o instalador na [página de versões](https://github.com/FelpudoFefe/flpd-releases/releases/latest) e abra.
+1. ⬇️ Baixe o [**instalador do FLPD**](https://github.com/FelpudoFefe/flpd-releases/releases/latest/download/FLPD-Engine-Instalador.exe) e abra. Ele baixa e instala sozinho a versão mais nova, com o foguete dando a volta. 🚀
 2. 🏷️ Crie seu perfil: nome, **Tag** e foto.
 3. 🎉 Pronto! O tour mostra onde fica cada coisa, e o app se atualiza sozinho daqui para frente.
 
