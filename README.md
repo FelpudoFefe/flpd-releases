@@ -52,6 +52,7 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 - 👉 **Cutuque**, **chame para a Sala** com toque de chamada ou **dê tempo de FLPD de presente**.
 - 🪪 **Perfil** com bio, vitrine de conquistas, jogos mais jogados e itens da Coleção: capas animadas, molduras, efeitos no nome, tags e auras.
 - 🔎 Viu alguém no Ranking? Abra o perfil e mande o **pedido de amizade** dali mesmo.
+- 💬 **Conecte o Discord** pelo perfil e ganhe o cargo de **Membro** no servidor oficial do FLPD na hora. Quem é **Premium** ganha o cargo Premium também, automático.
 - 🔒 Esconda o que quiser do perfil e use **Não incomodar** de verdade.
 
 ---
@@ -116,7 +117,7 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 - 🔄 **Atualiza sozinho**, com uma tela animada de foguete, dicas enquanto baixa e as novidades de cada versão.
 - 🪶 Minimizado, os efeitos e animações param, e só segue o que precisa (chamada, transmissão e Captura).
 - 🪟 **Abre junto com o Windows** (dá para desligar) e pode ficar **em segundo plano**, fora da barra de tarefas: pare o mouse no canto de cima à esquerda da tela e ele aparece.
-- 💬 **Suporte dentro do app** e um **tour** para quem está começando.
+- 💬 **Suporte de verdade**: abra um **ticket com número** no servidor oficial do FLPD, direto pelo app, só você e a equipe veem. E um **tour** para quem está começando.
 
 ---
 
