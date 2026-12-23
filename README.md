@@ -13,9 +13,15 @@ Grave seus clipes, jogue com os amigos, assista junto, ouça música com letra e
 ![Atualiza sozinho](https://img.shields.io/badge/atualiza-sozinho-23a55a?style=flat-square)
 ![Feito no Brasil](https://img.shields.io/badge/feito_no-Brasil_🇧🇷-ffdf00?style=flat-square&labelColor=009c3b)
 
-### [⬇️ Baixar a versão mais nova](https://github.com/FelpudoFefe/flpd-releases/releases/latest)
+### [⬇️ Baixar a versão mais nova](https://github.com/FelpudoFefe/flpd-releases/releases/latest/download/FLPD-Engine-Instalador.exe) · [🌐 Conhecer o site](https://flpdengine.vercel.app)
 
 </div>
+
+---
+
+## 🌐 Site novo
+
+Conheça o FLPD Engine por dentro em **[flpdengine.vercel.app](https://flpdengine.vercel.app)**: as telas de verdade do app numa janela em 3D, os estilos trocando a cor do site inteiro, o Duelo pra testar seu reflexo no navegador e o botão para baixar direto.
 
 ---
 
@@ -180,7 +186,8 @@ Libera as ferramentas especiais e uns mimos a mais. Dá para virar Premium no pr
 
 ### ⚡ Baixe, deixe com a sua cara e jogue melhor.
 
-[![Baixar](https://img.shields.io/badge/⬇️_Baixar_o_FLPD_Engine-ff2d55?style=for-the-badge)](https://github.com/FelpudoFefe/flpd-releases/releases/latest)
+[![Baixar](https://img.shields.io/badge/⬇️_Baixar_o_FLPD_Engine-ff2d55?style=for-the-badge)](https://github.com/FelpudoFefe/flpd-releases/releases/latest/download/FLPD-Engine-Instalador.exe)
+[![Site](https://img.shields.io/badge/🌐_flpdengine.vercel.app-9b4dff?style=for-the-badge)](https://flpdengine.vercel.app)
 
 <sub>Feito com ☕ e muita vontade de ganhar · 🇧🇷</sub>
 
