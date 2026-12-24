@@ -99,6 +99,8 @@ Igual ao painel das placas de vídeo, abrindo na direita da tela (**Alt+X**).
 - 📲 **Transferência PC ↔ celular** por QR Code · 📷 **Celular como webcam** · 💾 Pendrive bootável · ⏰ Ligar e desligar o PC agendado.
 - ⛏️ **Host de Minecraft:** crie o servidor do seu Minecraft, com ou sem mods (Forge, NeoForge, Fabric, Paper), num passo a passo, com console, admins e checagem de mods · 🔥 **Promoções e Cupons** nas lojas do Brasil, com rastreador de preço.
 - 🎮 **Minigames** de reflexo, mira, memória, palavras, ritmo e conhecimento (como **Qual o Maior?**), com meta e tag especial. Os **Externos** trazem jogos de navegador com volume próprio e sem anúncio.
+- 🧑‍🤝‍🧑 **Lobbies**: ache gente pra jogar Valorant, League of Legends, Fortnite, Minecraft, Rocket League e outros. Abra o seu lobby com as vagas e o código do grupo, ou peça para entrar no de alguém. O host aceita, e só quem entrou vê o código e o chat. Os lobbies também aparecem no Discord do FLPD, ao vivo.
+- 🤝 **Encontrar pessoas**: marque seus jogos, estilo e horários e veja quem tem gostos parecidos. Curtiu e a pessoa curtiu de volta? Viram amigos na hora.
 - 🏟️ **Torneios** por jogo, com inscrição, agenda e chaves (em breve: peça o lembrete no app).
 - 🏆 **Ranking** de Minigames, Externos, Jogos, Músicas, Vídeos e Total, entre amigos ou global. O 1º lugar global de cada um ganha uma **moldura exclusiva** (e perde se cair).
 - ⌨️ **Keybind:** troque teclas e escolha os atalhos dos macros e da Captura.
